@@ -4,7 +4,7 @@
 
 # Tiny Checkers
 
-A checkers engine in 3,397 bytes of Python: negamax alpha-beta search with
+A checkers engine in 2,624 bytes of Python: negamax alpha-beta search with
 iterative deepening, a transposition table, TT/capture-first move ordering
 and capture quiescence, over an incremental Zobrist hash and evaluation
 (man 100 with advancement/centre/back-rank terms, king 165).
@@ -47,6 +47,6 @@ runs against the house ladder, versus the house baseline's 726.
 - That trial scored Elo 1,113 (4 wins, 18 draws, 2 losses in 24 games);
   the spread against the earlier runs is the house's per-trial seed
   variation, not the engine, which has no randomness and reads no clock.
-- Size: main.py is 3,397 of the 4,096 bytes allowed; the whole tree is
-  7,975 of 8,192. The engine is the only code: it imports nothing beyond
+- Size: main.py is 2,624 of the 4,096 bytes allowed; the whole tree is
+  7,202 of 8,192. The engine is the only code: it imports nothing beyond
   the standard library and reads no file but the env's answers.
